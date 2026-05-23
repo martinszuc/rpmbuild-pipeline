@@ -168,7 +168,7 @@ spec:
         #!/usr/bin/env bash
         jq . sbom-merged.json
     - name: push-to-pulp-select-auth
-      image: quay.io/redhat-user-workloads/artifact-storage-tenant/tooling/pulp-tool-container:latest@sha256:583e721a97c0d24b5d71eb23e2a0dc5f1622ebacc63a9a8ab0fb702780f21bbd
+      image: quay.io/redhat-user-workloads/artifact-storage-tenant/tooling/pulp-tool-container:latest@sha256:717bb448fa6f5345cdb8b5ef8acbb546b29622311591dc13451b1f7d4c167740
       script: |
         #!/usr/bin/env bash
         set -e
